@@ -20,10 +20,9 @@ Python 3 with the following packages:
 ## How to run
 
 1. Download or clone this repository.
-2. Open `run_all.py` in Spyder.
-3. Check that the two image files are in the same folder as the script.
-4. Edit the parameters at the beginning of the script.
-5. Run the script.
+2. Check that the two image files are in the same folder as the script.
+3. Edit the parameters at the beginning of the script.
+4. Run the script.
 
 You can choose between three DCT coefficient configurations (1, 6 or 63 coefficients), select the reference image, and choose the coefficient used to plot the histograms.
 
